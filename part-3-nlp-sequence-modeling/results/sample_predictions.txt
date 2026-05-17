@@ -1,0 +1,17 @@
+Sample Predictions
+
+Message:
+"The support team solved my issue quickly."
+Predicted Sentiment: positive
+
+----------------------------------------
+
+Message:
+"I am very disappointed with the service."
+Predicted Sentiment: negative
+
+----------------------------------------
+
+Message:
+"Your request has been received."
+Predicted Sentiment: neutral
